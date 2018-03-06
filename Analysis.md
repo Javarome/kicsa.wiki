@@ -1,8 +1,8 @@
 KiCsa defines :
 
-* Employees (fellows)
-* Skills, linked together through various and paramerizable relationships (such as "Parent", "See also", "Use", etc.). A set of skills and relationships is called thesaurus.
-* Abilities : employees that have some skill(s) at some expertise level
+* **Employees** (fellows)
+* **Skills**, linked together through various and paramerizable relationships (such as "Parent", "See also", "Use", etc.). A set of skills and relationships is called thesaurus.
+* **Abilities**: employees that have some skill(s) at some expertise level
 
 Application end users can be anybody (employees or not). They have:
 
