@@ -44,8 +44,8 @@ Because of this later goal, KiCsa was put into the Open Source community in Dece
         * Announce
         * Users
   * Technical
-    * Administrator's manual
-    * Setup
-      * Requirements
-      * Installation
-    * Configuration
+    * [[Administrator's manual]]
+      * Setup
+        * Requirements
+        * Installation
+      * Configuration
