@@ -1,4 +1,4 @@
-See the Administrator's manual for installation instructions.
+See the [[Administrator's manual]] for installation instructions.
 
 ## Assembly
 Web application components.
