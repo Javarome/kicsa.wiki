@@ -8,7 +8,6 @@ The skill tree starts from the "root skill", which can be selected from the Admi
 * the **parents** of the current skill, as defined by the "Parents" relationships in the Administration page
 * the **childs**' short and long names of the current skill
 
-
 ## Skill details
 
 This page displays various informations about a given skill. This includes :
