@@ -31,7 +31,7 @@ Because of this later goal, KiCsa was put into the Open Source community in Dece
         * Web (JSP, HTML, CSS)
         * Config
         * Install
-    * Test
+    * [[Test]]
     * [[Deployment]]
     * Mailing lists
       * Developers
