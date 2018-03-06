@@ -9,7 +9,7 @@ Today SourceForge provides some project tools to the [KiCsa team](Team) :
   * Developers
   * Announces
 
-## [Team]
+## [[Team]]
 
 ## Releases
 Releases are usually published after 10 days of work. We try to avoid publishing after more that 10 days of work to avoid the project "tunnel" effect that keep some stakeholders away from the project orientations and results.
