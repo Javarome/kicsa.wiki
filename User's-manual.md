@@ -8,9 +8,13 @@ The skill tree starts from the "root skill", which can be selected from the Admi
 * the **parents** of the current skill, as defined by the "Parents" relationships in the Administration page
 * the **childs**' short and long names of the current skill
 
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillTreePage.png|alt=Skill tree]]
+
 ## Skill details
 
 This page displays various informations about a given skill. This includes :
+
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillDetail.png|alt=Skill detail]]
 
 * the skill's **short name**
 * the skill's **long name**
@@ -36,6 +40,7 @@ This page will depend on wether you are creating or updating the skill. At creat
 
 To enforce vitality of the thesaurus and cooperation of everyone, anybody is allowed to edit a relationship. However this does not mean that the modification will be accepted. Instead the proposed modification is sent to the owner of the skill, who accept it or not. In case of creation, the proposal is sent to skill parents.
 
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillEdit.png|alt=Skill edition]]
 
 ## Employee details
 
