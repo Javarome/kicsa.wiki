@@ -18,9 +18,9 @@ Because of this later goal, KiCsa was put into the Open Source community in Dece
     * Announce
     * FAQ
   * Technical
-    * Technical requirements
-    * Analysis
-    * Design
+    * [[Technical requirements]]
+    * [[Analysis]]
+    * [[Design]]
     * Implementation
       * JavaDoc
     * Configuration and change management
