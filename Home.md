@@ -12,8 +12,8 @@ Because of this later goal, KiCsa was put into the Open Source community in Dece
     * Roadmap
   * FAQ
   * Business
-    * Business requirements
-    * Use cases
+    * [[Business requirements]]
+    *   [[Use cases]]
     * Mailing lists
     * Announce
     * FAQ
