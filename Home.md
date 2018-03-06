@@ -13,7 +13,7 @@ Because of this later goal, KiCsa was put into the Open Source community in Dece
   * FAQ
   * Business
     * [[Business requirements]]
-    *   [[Use cases]]
+      * [[Use cases]]
     * Mailing lists
     * Announce
     * FAQ
