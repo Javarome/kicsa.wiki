@@ -38,7 +38,7 @@ Because of this later goal, KiCsa was put into the Open Source community in Dece
     * FAQ
   * Product	
     * Business
-      * User manual with screenshots
+      * [[User's manual]] with screenshots
       * Download
       * Mailing lists
         * Announce
