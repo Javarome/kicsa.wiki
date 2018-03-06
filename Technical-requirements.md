@@ -5,7 +5,7 @@ Application to test various technologies.
 The application must follow development rules defined by Orange.
 
 ## Portability
-Because the application sample but be applicable to the various contexts the designers/developpers will face, the application must be deployable on many different platforms without code modification (at worse parameterization).
+Because the application sample but be applicable to the various contexts the designers/developpers will face, the application must be [deployable](Deployment) on many different platforms without code modification (at worse parameterization).
 
 The pluggable aspects of the application are :
 
