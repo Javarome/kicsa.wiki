@@ -3,10 +3,11 @@
 
 KiCsa requires :
 
-a J2EE 1.2-compliant Web container, implying :
-Servlet 2.2
-JSP 1.1
-a SQL 92-compliant RDBMS with a JDBC 2.0-compliant driver
+* a J2EE 1.2-compliant Web container, implying :
+  * Servlet 2.2
+  * JSP 1.1
+* a SQL 92-compliant RDBMS with a JDBC 2.0-compliant driver
+
 Tested configurations are :
 
 Platform	Application server	Web server	Database
