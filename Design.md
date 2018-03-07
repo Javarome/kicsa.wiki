@@ -31,6 +31,8 @@ Transactions	 	JTA	1.0	UserTransaction
 ## Use-case view
 This section describes use cases realizations.
 
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillSelection.gif|alt=Skill selection]]
+
 ### Skill tree navigation
 
 ## Static view
