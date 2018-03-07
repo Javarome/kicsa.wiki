@@ -35,6 +35,7 @@ This section describes use cases realizations.
 
 ## Static view
 ### Subsystems
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/Subsystems.png|alt=Subsystems]]
 
 
 ### Presentation
