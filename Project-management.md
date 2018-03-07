@@ -17,9 +17,7 @@ Releases are usually published after 10 days of work. We try to avoid publishing
 Check the Files page for published releases available for download.
 
 ## Roadmap
-KiCsa roadmap	Version	0	Comment
-Release	4	5
-Fixpack	 	 
-Couche	Maintenance	 	 
-Persistence	JDBC	Yes	Relational databases
-JDO	No	Yes	Object persistence abstraction
+|               | Release	| 0.4 | 0.5 |                                |
+| ------------- | ------------- | --- | --- | ------------------------------ |
+| Persistence	| JDBC	        | Yes |	    | Relational databases           |
+|               | JDO          	| No  | Yes | Object persistence abstraction |
