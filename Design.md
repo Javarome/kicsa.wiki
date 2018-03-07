@@ -37,20 +37,18 @@ This section describes use cases realizations.
 ### Subsystems
 [[https://github.com/Javarome/kicsa/raw/master/doc/web/Subsystems.png|alt=Subsystems]]
 
-
 ### Presentation
 #### Skill control
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillActions.png|alt=Skill actions]]
 
 ### Service
 #### Skill services
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillServices.png|alt=Skill services]]
 
 #### Administration services
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/AdminServices.png|alt=Administration services]]
 
 ### Business
-
 
 #### Skill-related business objects
 
