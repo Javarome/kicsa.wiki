@@ -19,14 +19,12 @@ The KiCsa architecture is typically a 3-tier architecture, with :
   * integration layer : glue between memory data and data persisted in the KiCsa repository
 1. a data repository
 
-KiCsa architecture	Version	Alpha	Comment
-Release	1
-Fixpack	 
-Couche	Pattern	Maintenance	 
-Platform	J2EE	 	1.2	Not going beyond because WAS 4.03 support is a requirement
-Persistence	 	JDBC	2.0	Java DataBase Connectivity including DataSource
-JDO	1.0	Java Data Objects standard
-Transactions	 	JTA	1.0	UserTransaction
+|               | API  | Version | Comment                                                    |
+| ------------- | ---- | ------- | ---------------------------------------------------------- |
+| Platform	| J2EE | 1.2	 | Not going beyond because WAS 4.03 support is a requirement |
+| Persistence	| JDBC | 2.0	 | Java DataBase Connectivity including DataSource            |
+|               | JDO  | 1.0	 | Java Data Objects standard                                 |
+| Transactions	| JTA  | 1.0	 | UserTransaction                                            |
 
 ## Use-case view
 This section describes use cases realizations.
