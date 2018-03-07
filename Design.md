@@ -49,34 +49,37 @@ This section describes use cases realizations.
 [[https://github.com/Javarome/kicsa/raw/master/doc/web/AdminServices.png|alt=Administration services]]
 
 ### Business
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/Business.png|alt=Business]]
 
 #### Skill-related business objects
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillBusiness.png|alt=Skill business]]
 
 This way a skill network can be builded like this :
 
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillInstances.png|alt=Skill instances]]
 
 #### Skill tree view
 Providing a tree view of the skill network.
 
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillTreeBusiness.png|alt=Skill tree business]]
 
 #### Employee business objects
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/EmployeeBusiness.png|alt=Employee business]]
 
 ### Integration
-#### Skill data integration
 
+#### Skill data integration
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/SkillIntegration.png|alt=Skill integration]]
 
 #### Employee data integration
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/EmployeeIntegration.png|alt=Employee integration]]
 
 ### Common layer
+
 #### Preferences API
 J2SE 1.4 Preferences API built for J2SE versions prior to 1.4.
 
-
+[[https://github.com/Javarome/kicsa/raw/master/doc/web/Preferences.png|alt=Preferences]]
 
 ## Patterns
 KiCsa use a number of patterns to solve common problems :
